@@ -21,7 +21,7 @@ export const experienceData = [
       duration: "Mar 2024 - Present",
       // keep this as an array of strings
       description: [
-        "Managed a team of 10+ student technicians responsible for day-to-day IT support operations.",
+        "Managed a team of 20+ student technicians responsible for day-to-day IT support operations.",
         "Acted as Tier 2 escalation point for Level 1 technicians, routing more complex issues to Tier 3 staff and external groups.",
         "Logged, triaged, and escalated IT incidents in HelpSpot and followed them through to resolution.",
         "Supervised student staff in troubleshooting techniques, customer-service standards, and technical procedures.",
