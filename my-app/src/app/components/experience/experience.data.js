@@ -18,10 +18,10 @@ export const experienceData = [
     {
       title: "Help Desk Floor Coordinator",
       company: "IITS, Cal State University San Marcos",
-      duration: "Mar 2024 – Present",
+      duration: "Mar 2024 – June 2025",
       // keep this as an array of strings
       description: [
-        "Managed a team of 10+ student technicians responsible for day-to-day IT support operations.",
+        "Managed a team of 20+ student technicians responsible for day-to-day IT support operations.",
         "Acted as Tier 2 escalation point for Level 1 technicians, routing more complex issues to Tier 3 staff and external groups.",
         "Logged, triaged, and escalated IT incidents via HelpSpot ticketing tool, ensuring prompt resolution and high customer satisfaction.",
         "Supervised student staff in troubleshooting techniques, customer-service standards, and technical procedures.",
@@ -50,8 +50,8 @@ export const experienceData = [
       company: "Vons",
       duration: "Dec 2020 – Dec 2022",
       description: [
-        "Learned transferable communication and people skills that I carried to furutre employment",
-        "Processed and fulfilled online grocery orders under tight deadlines in a commercial envrioment.",
+        "Learned transferable communication and people skills that I carried to future employment.",
+        "Processed and fulfilled online grocery orders under tight deadlines in a commercial environment.",
         "Collaborated with front-end staff to ensure order accuracy and on-time completion."
       ],
       icon: "mdi:cart",
@@ -62,7 +62,7 @@ export const experienceData = [
       company: "Dr. Bronner’s",
       duration: "Jan 2020 – Mar 2020",
       description: [
-        "Learned the workflow of IT helpdesk and how to effectianly resolve IT tickets.",
+        "Learned the workflow of IT helpdesk and how to effectively resolve IT tickets.",
         "Assisted in incident management and technical troubleshooting in a manufacturing environment.",
         "Gained hands-on experience with enterprise level networking equipment and server hardware."
       ],
