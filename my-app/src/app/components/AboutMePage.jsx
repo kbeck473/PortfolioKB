@@ -42,17 +42,17 @@ export default function AboutMePage() {
         className="mt-5 space-y-12 text-left"
       >
         {/* Intro */}
-        <motion.section variants={item} className={cardClass}>
-          <div className="relative h-60 md:h-96">
+        <motion.section variants={item} className={`${cardClass} grid md:grid-cols-5`}>
+          <div className="relative h-80 md:h-auto md:col-span-2">
             <Image
-              src="/images/CartOptics.jpg"
-              alt="The CartOptics capstone team trying out AR glasses with groceries"
+              src="/images/kylepfp.jpg"
+              alt="Kyle Beck"
               fill
-              sizes="(min-width: 1136px) 1136px, 100vw"
-              className="object-cover"
+              sizes="(min-width: 768px) 500px, 100vw"
+              className="object-cover object-top"
             />
           </div>
-          <div className="p-7 md:p-10">
+          <div className="p-7 md:p-10 md:col-span-3">
             <h3 className="text-2xl font-bold">Hi, I’m Kyle</h3>
             <p className="mt-1 text-blue-500">Software Engineer &amp; IT Professional</p>
             {bio.map((paragraph) => (
