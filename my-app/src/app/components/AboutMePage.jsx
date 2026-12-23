@@ -53,7 +53,7 @@ export default function AboutMePage() {
             />
           </div>
           <div className="p-7 md:p-10 md:col-span-3">
-            <h3 className="text-2xl font-bold">Hi, I’m Kyle</h3>
+            <h3 className="text-2xl font-bold">Hi, I&apos;m Kyle</h3>
             <p className="mt-1 text-blue-500">Software Engineer &amp; IT Professional</p>
             {bio.map((paragraph) => (
               <p key={paragraph} className="mt-4 leading-relaxed text-[var(--gray-11)]">

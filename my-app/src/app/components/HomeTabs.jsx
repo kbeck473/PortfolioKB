@@ -12,7 +12,7 @@ import ProjectsPage from './projects/ProjectPage';
 export default function HomeTabs() {
   return (
     <Tabs.Root defaultValue="experience" className="w-full">
-      {/* Tab list stays as you had it */}
+      {/* Tab list */}
       <Tabs.List className="w-full px-3 sm:px-6">
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 justify-items-center w-full">
           {['about','education','experience','projects'].map((value, i) => (

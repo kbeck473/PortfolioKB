@@ -21,7 +21,7 @@ export default function ProjectsPage() {
     <Container size="4" style={{ margin: "0 auto", padding: "2rem 1rem" }}>
       <Heading size="7" as="h2">Projects</Heading>
       <Text size="2" color="gray">
-        A selection of my work showcasing key technologies and outcomes.
+        Some of the things I&apos;ve built.
       </Text>
 
       <motion.div

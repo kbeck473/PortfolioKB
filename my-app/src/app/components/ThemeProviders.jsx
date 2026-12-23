@@ -11,7 +11,7 @@ export default function ThemeProviders({ children }) {
       defaultTheme="system"
       enableSystem
       disableTransitionOnChange
-      enableColorScheme={false}    // ← turn off <html style="color-scheme:...">
+      enableColorScheme={false}    // turn off <html style="color-scheme:...">
     >
       {children}
     </ThemeProvider>

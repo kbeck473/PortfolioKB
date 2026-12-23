@@ -1,6 +1,6 @@
 @import "tailwindcss";   /* v4 bundles base, components & utilities */
 
-/* ── your global resets & design tokens ── */
+/* global resets & design tokens */
 
 :root {
   /* brand colors you can reference in CSS or via Tailwind custom colors */
@@ -12,7 +12,6 @@
 
 html {
   scroll-behavior: smooth;
-  /* you can also @apply here if you prefer, once your config globs it */
 }
 
 body {
@@ -21,7 +20,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* 🔥 Removed forced white text on all <a> tags */
+/* links */
 a {
   /* no forced color */
   text-decoration: none;
@@ -29,7 +28,6 @@ a {
 }
 
 a:hover {
-  /* you can still keep the hover brand color if you like */
   color: var(--brand-hover);
 }
 

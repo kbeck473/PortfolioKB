@@ -78,11 +78,11 @@ export default function ContactForm() {
         disabled={status === 'loading'}
         className="w-full py-2 bg-green-600 text-white rounded hover:bg-green-700 disabled:opacity-50"
       >
-        {status === 'loading' ? 'Sending…' : 'Send Message'}
+        {status === 'loading' ? 'Sending...' : 'Send Message'}
       </button>
 
       {status === 'success' && (
-        <p className="text-green-700">Thanks! I’ll get back to you soon.</p>
+        <p className="text-green-700">Thanks! I&apos;ll get back to you soon.</p>
       )}
       {status === 'error' && (
         <p className="text-red-700">Oops! {errorMessage}</p>
