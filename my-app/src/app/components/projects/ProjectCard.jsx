@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import Image from "next/image";
 import { Icon } from "@iconify/react";
 
 export default function ProjectCard({
@@ -26,11 +27,13 @@ export default function ProjectCard({
         background: "var(--color-panel)",
       }}
     >
-      <div className="w-full h-60 overflow-hidden">
-        <img
+      <div className="relative w-full h-60 overflow-hidden">
+        <Image
           src={imageSrc}
           alt={title}
-          className="w-full h-full object-cover rounded-t-2xl"
+          fill
+          sizes="(min-width: 768px) 50vw, 100vw"
+          className="object-cover rounded-t-2xl"
         />
       </div>
       <div className="p-7">
@@ -53,7 +56,7 @@ export default function ProjectCard({
           )}
         </div>
 
-        <p className="text-base text-[var(--color-foreground)] opacity-80 mb-4">{description}</p>
+        <p className="text-left text-base text-[var(--color-foreground)] opacity-80 mb-4">{description}</p>
 
         {/* Tags */}
         {tags.length > 0 && (

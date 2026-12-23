@@ -1,5 +1,22 @@
 export const projectData = [
   {
+    title: "Kubernetes Home Lab",
+    subtitle: "3D-printed rack with Proxmox and pfSense",
+    description:
+      "A rack-mounted home lab I built to practice enterprise IT and system administration. It runs Proxmox for virtual machines, TrueNAS for redundant network storage, and a K3S Kubernetes cluster for containers, managed through Rancher. I also host monitoring and game servers on it. A pfSense firewall segments the network, and I connect remotely over VPN.",
+    imageSrc: "/images/serverrack.png",
+    technologies: [
+      { name: "Kubernetes (K3S)", iconSrc: "logos:kubernetes" },
+      { name: "Proxmox VE", iconSrc: "simple-icons:proxmox" },
+      { name: "pfSense", iconSrc: "simple-icons:pfsense" },
+      { name: "3D Printing", iconSrc: "mdi:printer-3d" },
+      { name: "Raspberry Pi", iconSrc: "logos:raspberry-pi" },
+      { name: "Docker", iconSrc: "logos:docker-icon" },
+      { name: "Linux", iconSrc: "logos:linux-tux" },
+      { name: "Networking", iconSrc: "mdi:ethernet" },
+    ],
+  },
+  {
     title: "AR+AI CartOptics",
     subtitle: "AR shopping tool with Gen AI",
     description:
@@ -18,9 +35,9 @@ export const projectData = [
   },
   {
     title: "Portfolio Website",
-    subtitle: "Next.js Portfolio & Blog",
+    subtitle: "Next.js Site with CI/CD",
     description:
-      "This site. Built with Next.js, React, and Tailwind CSS, with Framer Motion for the animations. Works on desktop and mobile.",
+      "This site. Built with Next.js, React, and Tailwind CSS, with Framer Motion for the animations. Every push to main deploys automatically through Vercel.",
     imageSrc: "/images/porti.png",
     githubUrl: "https://github.com/kbeck473/PortfolioKB",
     technologies: [
@@ -31,22 +48,6 @@ export const projectData = [
       { name: "Framer Motion", iconSrc: "simple-icons:framer" },
       { name: "JavaScript", iconSrc: "logos:javascript" },
       { name: "Vercel", iconSrc: "logos:vercel-icon" },
-    ],
-  },
-  {
-    title: "3D-Printed Home Server Rack",
-    subtitle: "Custom Rackmount Lab Build",
-    description:
-      "A rack-mounted home lab I built to practice enterprise IT and system administration. It runs Proxmox for virtual machines, TrueNAS for redundant network storage, and a K3S Kubernetes cluster for containers, managed through Rancher. I also host monitoring and game servers on it. A pfSense firewall segments the network, and I connect remotely over VPN.",
-    imageSrc: "/images/serverrack.png",
-    technologies: [
-      { name: "Proxmox VE", iconSrc: "simple-icons:proxmox" },
-      { name: "pfSense", iconSrc: "simple-icons:pfsense" },
-      { name: "3D Printing", iconSrc: "mdi:printer-3d" },
-      { name: "Raspberry Pi", iconSrc: "logos:raspberry-pi" },
-      { name: "Docker", iconSrc: "logos:docker-icon" },
-      { name: "Linux", iconSrc: "logos:linux-tux" },
-      { name: "Networking", iconSrc: "mdi:ethernet" },
     ],
   },
   {

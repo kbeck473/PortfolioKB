@@ -17,6 +17,12 @@ export const stats = [
 
 export const focusAreas = [
   {
+    icon: "mdi:server-network",
+    title: "Cloud & Home Lab",
+    description:
+      "Running Proxmox, TrueNAS and a K3S Kubernetes cluster at home, secured behind a pfSense firewall.",
+  },
+  {
     icon: "mdi:code-braces",
     title: "Software Engineering",
     description:
@@ -28,15 +34,13 @@ export const focusAreas = [
     description:
       "Supporting users, managing access in Entra ID and Active Directory, and deploying apps and devices through Intune.",
   },
-  {
-    icon: "mdi:server-network",
-    title: "Cloud & Home Lab",
-    description:
-      "Running Proxmox, TrueNAS and a K3S Kubernetes cluster at home, secured behind a pfSense firewall.",
-  },
 ];
 
 export const skillGroups = [
+  {
+    title: "Cloud & Infrastructure",
+    skills: ["AWS", "GCP", "Kubernetes", "Docker", "Linux", "Proxmox", "pfSense", "Intune", "Entra ID"],
+  },
   {
     title: "Languages & Frameworks",
     skills: ["JavaScript", "React", "Next.js", "Node.js", "Java", "C/C++", "C#", "SQL", "HTML", "CSS"],
@@ -44,10 +48,6 @@ export const skillGroups = [
   {
     title: "Tools & Technologies",
     skills: ["GitHub Actions", "Jenkins", "Vercel", "Unity", "Selenium", "Wireshark", "Jira", "HelpSpot"],
-  },
-  {
-    title: "Cloud & Infrastructure",
-    skills: ["AWS", "GCP", "Kubernetes", "Docker", "Linux", "Proxmox", "pfSense", "Intune", "Entra ID"],
   },
 ];
 

@@ -12,7 +12,7 @@ export default function Navbar() {
         bg-[var(--color-panel-solid)]
       "
     >
-      <div className="w-full px-6 py-4 flex justify-between items-center">
+      <div className="w-full px-4 sm:px-6 py-4 flex justify-between items-center">
         {/* Logo */}
         <a
           href="/"
@@ -27,7 +27,7 @@ export default function Navbar() {
         </a>
 
         {/* Social links - card-style buttons, text color stays constant */}
-        <NavigationMenu.List className="flex gap-4 items-center">
+        <NavigationMenu.List className="flex gap-2 sm:gap-4 items-center">
           {[
             {
               href: "https://github.com/kbeck473",
