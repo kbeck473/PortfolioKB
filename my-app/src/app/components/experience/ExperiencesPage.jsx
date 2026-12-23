@@ -28,8 +28,7 @@ export default function ExperiencesPage() {
         Professional Experience
       </Heading>
       <Text size="2" color="gray">
-        Below is a summary of my professional roles, highlighting the skills and
-        impact I’ve delivered.
+        Where I&apos;ve worked and what I did there.
       </Text>
 
       <motion.div

@@ -82,8 +82,8 @@ export default function HeroSection() {
             className="text-lg max-w-xl mx-auto lg:mx-0 font-bold"
             style={{ color: 'var(--gray11)' }}
           >
-            I’m Kyle Beck—a Software Engineering graduate and IT professional.
-            Welcome to my portfolio where I showcase AR/AI, full-stack dev, and more.
+            I&apos;m Kyle Beck, a Software Engineering graduate and IT professional.
+            Here you can see my work in AR/AI, full-stack development, and more.
           </motion.p>
 
           <motion.div variants={item} className="flex justify-center lg:justify-start gap-4">

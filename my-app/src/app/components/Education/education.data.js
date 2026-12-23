@@ -2,7 +2,7 @@ export const educationData = [
   {
     institution: "California State University San Marcos",
     degree: "B.S. Software Engineering",
-    duration: "2021 – 2025",
+    duration: "2021 - 2025",
     imageSrc: "/images/CSUSM.jpg",
     highlights: [
       "Extensive training in Software Architecture, Algorithms, and Human-Computer Interaction.",
@@ -20,7 +20,7 @@ export const educationData = [
     institution: "Amazon Web Services",
     degree: "AWS Certified Cloud Practitioner",
     duration: "June 2025",
-    imageSrc: "/images/aws-ccp.png", // You'll need to add this image to your public/images folder
+    imageSrc: "/images/aws-ccp.png",
     highlights: [
       "Validated foundational knowledge of cloud concepts, AWS services, security, pricing, and support.",
       "Studied best practices for deploying cloud-native applications and managing AWS environments.",

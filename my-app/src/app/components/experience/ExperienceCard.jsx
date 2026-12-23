@@ -47,7 +47,7 @@ export default function ExperienceCard({
           ))}
         </ul>
 
-        {/* Optional “Learn More” link/button */}
+        {/* Optional "Learn More" link/button */}
         {link && (
           <Button asChild size="3" variant="outline" className="mt-4">
             <a href={link} target="_blank" rel="noopener noreferrer">

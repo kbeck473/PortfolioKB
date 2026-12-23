@@ -1,6 +1,6 @@
 export const bio = [
-  "I’m a software engineer who loves turning ideas into real, useful things. With a background in IT support and hands-on engineering, I enjoy building tools and systems that connect the digital and physical worlds.",
-  "I earned my B.S. in Software Engineering at Cal State San Marcos, where my capstone team worked with Qualcomm to build CartOptics, an AR shopping assistant powered by AI. Today I support staff across SIATech’s 14 sites and central office, and at home I run my own server rack to keep learning about cloud and infrastructure.",
+  "I'm a software engineer with a background in IT support. I like building things people actually use, especially projects that mix software with hardware.",
+  "I earned my B.S. in Software Engineering at Cal State San Marcos, where my capstone team worked with Qualcomm to build CartOptics, an AR shopping assistant powered by AI. Today I support staff across SIATech's 14 sites and central office, and at home I run my own server rack to keep learning about cloud and infrastructure.",
 ];
 
 export const facts = [

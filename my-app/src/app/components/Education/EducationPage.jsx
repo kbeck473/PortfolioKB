@@ -26,7 +26,7 @@ export default function EducationPage() {
         Education
       </Heading>
       <Text size="2" color="gray" className="mb-6">
-        A summary of my academic background and key highlights from my degree programs and certifications.
+        My degree and certifications.
       </Text>
 
       <motion.div

@@ -1,9 +1,9 @@
 export const projectData = [
   {
     title: "AR+AI CartOptics",
-    subtitle: "AR shoping tool Gen AI",
+    subtitle: "AR shopping tool with Gen AI",
     description:
-      "An AR grocery assistant built with Unity and Snapdragon Spaces, developed in partnership with Qualcomm as student developers. Uses YOLOv8 for real-time product recognition, overlaying price, nutritional facts, and allergen details with generative AI on the cloud.",
+      "An AR grocery assistant built with Unity and Snapdragon Spaces, developed in partnership with Qualcomm as student developers. It recognizes products in real time with YOLOv8, then uses generative AI in the cloud to overlay price, nutrition facts, and allergen details.",
     imageSrc: "/images/CartOptics.jpg",
     githubUrl: "https://github.com/kbeck473/CartOptics",
     technologies: [
@@ -20,7 +20,7 @@ export const projectData = [
     title: "Portfolio Website",
     subtitle: "Next.js Portfolio & Blog",
     description:
-      "A responsive, modern portfolio built with Next.js, React, Tailwind CSS, and Framer Motion. Features dynamic project cards, smooth animations using framer motion, and a clean layout optimized for both desktop and mobile viewing.",
+      "This site. Built with Next.js, React, and Tailwind CSS, with Framer Motion for the animations. Works on desktop and mobile.",
     imageSrc: "/images/porti.png",
     githubUrl: "https://github.com/kbeck473/PortfolioKB",
     technologies: [
@@ -37,7 +37,7 @@ export const projectData = [
     title: "3D-Printed Home Server Rack",
     subtitle: "Custom Rackmount Lab Build",
     description:
-      "Designed and deployed a rack-mounted home lab environment to simulate enterprise IT infrastructure and system administration workflows. Built a virtualized self-hosting platform using Proxmox, integrated redundant network storage with TrueNAS, and deployed a K3S Kubernetes cluster for containerized applications and service orchestration. Managed services through Rancher, implemented monitoring and game server hosting, and secured the environment with pfSense firewall segmentation and VPN-based remote access.",
+      "A rack-mounted home lab I built to practice enterprise IT and system administration. It runs Proxmox for virtual machines, TrueNAS for redundant network storage, and a K3S Kubernetes cluster for containers, managed through Rancher. I also host monitoring and game servers on it. A pfSense firewall segments the network, and I connect remotely over VPN.",
     imageSrc: "/images/serverrack.png",
     technologies: [
       { name: "Proxmox VE", iconSrc: "simple-icons:proxmox" },
@@ -53,7 +53,7 @@ export const projectData = [
     title: "CSUSM Fitness",
     subtitle: "Java Gym Admin Desktop App",
     description:
-      "A Java desktop application for fitness facility administrators. Manage member check-ins/outs, view status, edit personal details, and monitor real-time occupancy. Integrates MySQL for robust data storage and retrieval.",
+      "A Java desktop application for fitness facility administrators. Staff can check members in and out, view their status, edit their details, and see current occupancy. Data is stored in MySQL.",
     imageSrc: "/images/csusmfitness.png",
     githubUrl: "https://github.com/kbeck473/CSUSMFitness",
     technologies: [
