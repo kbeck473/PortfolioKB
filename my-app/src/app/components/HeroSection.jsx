@@ -64,11 +64,9 @@ export default function HeroSection() {
           >
             <TypeAnimation
               sequence={[
+                'Cloud & DevOps', 2000,
+                'AWS Certified', 2000,
                 'Software Engineer', 2000,
-                'Cloud Enthusiast', 2000,
-                'IT Professional', 2000,
-                'Problem Solver', 2000,
-                'Powerlifter', 2000,
               ]}
               wrapper="span"
               cursor
@@ -82,15 +80,16 @@ export default function HeroSection() {
             className="text-lg max-w-xl mx-auto lg:mx-0 font-bold"
             style={{ color: 'var(--gray11)' }}
           >
-            I&apos;m Kyle Beck, a Software Engineering graduate and IT professional.
-            Here you can see my work in AR/AI, full-stack development, and more.
+            I&apos;m Kyle Beck, a Software Engineering graduate and IT professional in San Diego,
+            focused on cloud and DevOps. I run a Kubernetes home lab and hold the
+            AWS Cloud Practitioner certification.
           </motion.p>
 
           <motion.div variants={item} className="flex justify-center lg:justify-start gap-4">
             {/* Download Resume */}
             <a
               href="/Kyle_Beck_IT_Q.pdf"
-              download
+              download="Kyle_Beck_Resume.pdf"
               className={buttonClass}
             >
               <Icon icon="mdi:download" className="w-5 h-5" />

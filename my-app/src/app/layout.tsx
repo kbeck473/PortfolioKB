@@ -19,8 +19,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kyle Beck Portfolio",
-  description: "Created by Kyle Beck",
+  metadataBase: new URL("https://www.kylebeck.dev"),
+  title: "Kyle Beck | Cloud & DevOps",
+  description:
+    "Portfolio of Kyle Beck, a San Diego software engineering graduate and AWS Certified Cloud Practitioner focused on cloud and DevOps.",
+  openGraph: { type: "website", url: "/", siteName: "Kyle Beck" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
