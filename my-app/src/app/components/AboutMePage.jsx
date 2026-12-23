@@ -1,109 +1,138 @@
 'use client';
 
 import React from 'react';
-import { Card, Heading, Text, Flex, Box, Separator } from '@radix-ui/themes';
+import Image from 'next/image';
+import { Container, Heading, Text } from '@radix-ui/themes';
 import { Icon } from '@iconify/react';
 import { motion } from 'framer-motion';
+import { bio, facts, stats, focusAreas, skillGroups, interests } from './about.data';
 
 const parent = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { when: 'beforeChildren', staggerChildren: 0.2 },
-  },
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.15 } },
 };
-const child = {
-  hidden: { opacity: 0, y: 24 },
+const item = {
+  hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0 },
 };
 
+const cardClass = 'rounded-2xl shadow-lg overflow-hidden';
+const hoverClass = 'h-full transition duration-300 hover:scale-[1.015] hover:shadow-2xl';
+
+function SectionHeading({ children }) {
+  return (
+    <Heading size="5" as="h3" mb="4" align="center">
+      {children}
+    </Heading>
+  );
+}
+
 export default function AboutMePage() {
   return (
-    <motion.div
-      initial="hidden"
-      animate="visible"
-      variants={parent}
-      className="w-full px-4 flex justify-center pt-12 pb-12 min-h-[40vh]"
-    >
-      <motion.div variants={child} className="w-full flex justify-center">
-        <Card
-          size="4"
-          className="
-            w-full max-w-4xl
-            transition-all duration-300
-            hover:scale-[1.0125] hover:shadow-2xl
-            rounded-2xl overflow-hidden shadow-lg
-          "
-          style={{
-            padding: 0,
-            borderRadius: "2rem",
-            background: "var(--color-panel)",
-          }}
-        >
-          <Flex
-            direction={{ initial: "column", md: "row" }}
-            align="stretch"
-            className="w-full"
-          >
-            {/* Image on the left (or top on mobile) */}
-            <Box className="w-full md:w-1/3 h-64 md:h-auto">
-              <img
-                src="/images/kylepfp.jpg"
-                alt="Kyle Beck"
-                className="w-full h-full object-cover rounded-t-2xl md:rounded-t-none md:rounded-l-2xl shadow-lg"
-                style={{ minHeight: 256, objectPosition: "center" }}
-                loading="lazy"
-              />
-            </Box>
-            {/* Card content on the right */}
-            <Box className="w-full md:w-2/3 px-10 py-12 flex flex-col gap-6 justify-center">
-              {/* Header */}
-              <Heading size="7" as="h1" className="mb-2 tracking-tight">
-                About Me
-              </Heading>
-              {/* Subtext */}
-              <Text size="3" color="gray" className="mb-4">
-                Software Engineer • CSUSM Graduate • San Diego
-              </Text>
-              {/* About Paragraph */}
-              <Text size="4" as="p" className="mb-6">
-                I’m Kyle—a software engineer who loves turning ideas into real, useful things. With a background in IT support and hands-on engineering, I enjoy building tools and systems that connect the digital and physical worlds.
-              </Text>
-              {/* Interests Subtitle */}
-              <Heading size="5" as="h2" className="mb-2 mt-2 tracking-tight">
-                Interests
-              </Heading>
-              {/* Icons */}
-              <Flex gap="6" wrap="wrap" align="center" justify="start">
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:dumbbell" width={28} height={28} className="text-blue-500" />
-                  <Text size="2" className="mt-1">Powerlifting</Text>
-                </Flex>
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:school" width={28} height={28} className="text-indigo-600" />
-                  <Text size="2" className="mt-1">CSUSM Athlete</Text>
-                </Flex>
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:music" width={28} height={28} className="text-pink-500" />
-                  <Text size="2" className="mt-1">Festivals</Text>
-                </Flex>
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:car-sports" width={28} height={28} className="text-yellow-500" />
-                  <Text size="2" className="mt-1">Cars</Text>
-                </Flex>
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:keyboard-variant" width={28} height={28} className="text-green-500" />
-                  <Text size="2" className="mt-1">Keyboards</Text>
-                </Flex>
-                <Flex direction="column" align="center" gap="1">
-                  <Icon icon="mdi:watch-variant" width={28} height={28} className="text-purple-500" />
-                  <Text size="2" className="mt-1">Watches</Text>
-                </Flex>
-              </Flex>
-            </Box>
-          </Flex>
-        </Card>
+    <Container size="4" style={{ margin: '0 auto', padding: '2rem 1rem' }}>
+      <Heading size="7" as="h2">About Me</Heading>
+      <Text size="2" color="gray">
+        Who I am, what I work on, and what I enjoy outside of work.
+      </Text>
+
+      <motion.div
+        variants={parent}
+        initial="hidden"
+        animate="visible"
+        className="mt-5 space-y-12 text-left"
+      >
+        {/* Intro */}
+        <motion.section variants={item} className={cardClass}>
+          <div className="relative h-60 md:h-96">
+            <Image
+              src="/images/CartOptics.jpg"
+              alt="The CartOptics capstone team trying out AR glasses with groceries"
+              fill
+              sizes="(min-width: 1136px) 1136px, 100vw"
+              className="object-cover"
+            />
+          </div>
+          <div className="p-7 md:p-10">
+            <h3 className="text-2xl font-bold">Hi, I’m Kyle</h3>
+            <p className="mt-1 text-blue-500">Software Engineer &amp; IT Professional</p>
+            {bio.map((paragraph) => (
+              <p key={paragraph} className="mt-4 leading-relaxed text-[var(--gray-11)]">
+                {paragraph}
+              </p>
+            ))}
+            <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+              {facts.map(({ icon, label }) => (
+                <li key={label} className="flex items-center gap-2 text-sm">
+                  <Icon icon={icon} width={20} height={20} className="shrink-0 text-blue-500" />
+                  {label}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </motion.section>
+
+        {/* Stats */}
+        <motion.ul variants={item} className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+          {stats.map(({ value, label }) => (
+            <li key={label} className={`${cardClass} p-6`}>
+              <span className="block text-3xl font-bold text-blue-500">{value}</span>
+              <span className="mt-1 block text-sm text-[var(--gray-11)]">{label}</span>
+            </li>
+          ))}
+        </motion.ul>
+
+        {/* Focus areas */}
+        <motion.section variants={item}>
+          <SectionHeading>What I Do</SectionHeading>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {focusAreas.map(({ icon, title, description }) => (
+              <div key={title} className={`${cardClass} ${hoverClass} p-7`}>
+                <Icon icon={icon} width={32} height={32} className="text-blue-500" />
+                <h4 className="mt-3 text-lg font-bold">{title}</h4>
+                <p className="mt-2 text-[0.95rem] text-[var(--gray-11)]">{description}</p>
+              </div>
+            ))}
+          </div>
+        </motion.section>
+
+        {/* Skills */}
+        <motion.section variants={item}>
+          <SectionHeading>Skills</SectionHeading>
+          <div className={`${cardClass} p-7 grid gap-8 md:grid-cols-3`}>
+            {skillGroups.map(({ title, skills }) => (
+              <div key={title}>
+                <h4 className="text-sm font-semibold text-[var(--gray-11)]">{title}</h4>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  {skills.map((skill) => (
+                    <li
+                      key={skill}
+                      className="rounded-full bg-[var(--gray-3)] px-3 py-1 text-sm font-medium"
+                    >
+                      {skill}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </motion.section>
+
+        {/* Interests */}
+        <motion.section variants={item}>
+          <SectionHeading>Outside of Work</SectionHeading>
+          <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 text-center">
+            {interests.map(({ icon, label, color }) => (
+              <li
+                key={label}
+                className={`${cardClass} ${hoverClass} flex flex-col items-center gap-2 p-5`}
+              >
+                <Icon icon={icon} width={32} height={32} className={color} />
+                <span className="text-sm font-medium">{label}</span>
+              </li>
+            ))}
+          </ul>
+        </motion.section>
       </motion.div>
-    </motion.div>
+    </Container>
   );
 }
