@@ -1,7 +1,7 @@
 export const projectData = [
   {
     title: "AR+AI CartOptics",
-    subtitle: "AR shoping tool Gen AI",
+    subtitle: "AR Shopping Tool with Gen AI",
     description:
       "An AR grocery assistant built with Unity and Snapdragon Spaces, developed in partnership with Qualcomm as student developers. Uses YOLOv8 for real-time product recognition, overlaying price, nutritional facts, and allergen details with generative AI on the cloud.",
     imageSrc: "/images/CartOptics.jpg",

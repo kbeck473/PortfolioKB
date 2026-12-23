@@ -62,7 +62,7 @@ export default function Navbar() {
                 }}
               >
                 <Icon size={22} />
-                <span className="text-base">{label}</span>
+                <span className="sr-only sm:not-sr-only text-base">{label}</span>
               </NavigationMenu.Link>
             </NavigationMenu.Item>
           ))}
